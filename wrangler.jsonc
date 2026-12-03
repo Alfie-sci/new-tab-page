@@ -1,0 +1,8 @@
+{
+  "name": "firefox-new-tab",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "."
+  },
+  "previews": {}
+}
