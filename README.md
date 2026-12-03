@@ -1,5 +1,6 @@
 # This is my custom fork of mlemlab's custom helium ntp
 My additions include: Using the background from helium://setup, removing the url bar, changing the time's font, size and colour.
+This branch follows a firefox theme for use in the eponymous browser.
 
 
 # Disclosure & Attribution
